@@ -12,12 +12,12 @@ The Target Location embed many parameters such as Network repositories or how to
 * '''The Library folder'''
 *: This is the folder where the Manager seeks for available Packages to be installed into the Target Destination folder.
 *: The Packages are (should be) created by developers in accordance to the third-party file tree and the Target Destination folder to be properly installed, this is why a Library folder is usually very specific to one particular Target Location and should never be shared between several ones.
-*: <blockquote>''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
+*: <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
 
 * '''The Backup folder'''
 *: This is the folder where the Manager will store backup of third-party software's overwritten files and the related restoration informations so to be able to properly uninstall Packages and restore the third-party software files to their original state.
 *: The Backup folder is a sensitive part, if this folder is deleted, or its content alterated, the Manager will no longer be able to restore the original third-party software files.
-*: <blockquote>''The way the Manager create and store backup data should allow this folder to be shared between several Target Location. However because a small risk of name collision remains, and because mixed backup data would be harder to identify in case of manual intervention, this is not encouraged.''</blockquote>
+*: <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]''The way the Manager create and store backup data should allow this folder to be shared between several Target Location. However because a small risk of name collision remains, and because mixed backup data would be harder to identify in case of manual intervention, this is not encouraged.''</blockquote>
 
 =The Target Location home folder=
 
@@ -27,7 +27,7 @@ Like its parent element (Software Context) the Target Location takes place in it
 
 Any Target Location must have its own home folder, not shared with another, itself placed intot a Software Context's home folder.
 
-<blockquote>''The Target Location home folder can be renamed as wants. The definition file can also be renamed and not necessarily identical to its home folder.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]''The Target Location home folder can be renamed as wants. The definition file can also be renamed and not necessarily identical to its home folder.''</blockquote>
 
 * A Target Location home folder alone out of a Software Context's home folder '''is unusable'''.
 * A Target Location definition file (.oml) alone, out of its home folder (eg. directly placed into the Software Context home folder) '''is unusable'''.
@@ -35,7 +35,7 @@ Any Target Location must have its own home folder, not shared with another, itse
 
 The reason is that Target Locations are discovered during Software Context loading in a specific way: When a Software Context loads, the Manager seeks for subfolders within the Software Context's home folder, in each subfolder search for a Target Location definition file (.oml) and if found, loads the Target Location like a Software Context's module. So, Target Locations and Software Context are not formally linked together, this linking is dynamic, created at Software Context loading depending on found Target Locations within the Software Context's home folder.
 
-<blockquote>''What should be understood here is that it is actualy possible to move or copy a Target Location from one Software Context to another simply by moving or copying its home folder with its content from a Software Context home folder to another one.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]''What should be understood here is that it is actualy possible to move or copy a Target Location from one Software Context to another simply by moving or copying its home folder with its content from a Software Context home folder to another one.''</blockquote>
 
 In default configuration, a Target Locations home folder contain the two Library and Backup subfolders. However they are not necessarly used since Target Locations options allow to use custom external folders instead of the default ones. This subject is more detailed in the dedicated section bellow.
 
@@ -45,7 +45,7 @@ The parameters related to a Target Locations is saved in a file with the OML ext
 
 '''The location of the Target Locations definition file determins the Target Locations home folder'''. In other words, if you move the definition file to another Software Context home's direct subfolder, the new subfolder where you moved the definition file will becomes its home folder, and this whatever its content.
 
-<blockquote>''The OML file is actualy a standard UTF-8 encoded XML file. It can be viewed and edited using any text editor supporting UTF-8 encoding.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]''The OML file is actualy a standard UTF-8 encoded XML file. It can be viewed and edited using any text editor supporting UTF-8 encoding.''</blockquote>
 
 =Custom Library and Backup folders=
 
@@ -56,7 +56,7 @@ In the default configuration, the Library and Backup folders are direct subfolde
 
 For these reasons, it is encouraged to use the default configuration, with Library and Backup folders as subfolders within the Target Location's home folder. '''However''', because there are always particular case and exceptions and because choice is better than no choice, it is possible to define custom and external folders as Target Location's Library and (or) Backup folders. These options are perfectly valid and technically transparent. In charge of the user to be care of what he is doing.
 
-<blockquote>''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
 
 =Creating a new Target Location=
 
@@ -82,7 +82,7 @@ This is the indicative name used to identify the Target Location among the other
 
 This is the third-party software reference target folder, where Packages are to be installed. This is the root of the the third-party software's file tree, and where the Packages's files will be copied to complete or overwrite third-party software's files. This is usually the targeted third-party software root (or installation) folder.
 
-<blockquote>''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
 
 ===Use custom Library folder===
 
@@ -104,13 +104,13 @@ This properties tab gather the Target Location's key parameters.
 
 This is the indicative name or title, used to identify the Target Location among the others.
 
-<blockquote>''Changing this value will also rename the Target Location's home folder and definition file. However this is done for consistency purposes only. Target Location's indicative name, definition files and home folder can each be named diferently, it still technically valid.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]''Changing this value will also rename the Target Location's home folder and definition file. However this is done for consistency purposes only. Target Location's indicative name, definition files and home folder can each be named diferently, it still technically valid.''</blockquote>
 
 ===Target Destination folder===
 
 This is the folder where the Packages's (Mods) files are copied (installed) to modify the targeted third-party software. This is usually the third-party software root (or installation) folder.
 
-<blockquote>''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
 
 ===Use custom Library folder===
 
@@ -152,26 +152,26 @@ This properties tab gather parameters related to backup data storage options.
 
 If this option is enabled, the generated backup data are stored as archive files (with the OZB extension (.ozb)) instead of regular subfolders within the Backup folder. It is encouraged to enable this option to avoid repetitive creation and deletion of entires trees of files and subfolders within the Backup folder. Using archive files, there is only one file created per Package installation.
 
-<blockquote>''The OZB format is actually a standard ZIP file with specific extension and can be opened either using a specific application or via Windows Explorer after having renamed it with .zip extension.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]''The OZB format is actually a standard ZIP file with specific extension and can be opened either using a specific application or via Windows Explorer after having renamed it with .zip extension.''</blockquote>
 
 ===Backup archive files compression===
 
 If store backup as archive files option is enabled, this parameter allow to disable or choose the archive compression level. Notice that the more the compression level is high, the more it require computational ressources and time.
 
-<blockquote>''Unless you really need to save disk space, it is encouraged to leave the compression disabled to keep good performances and take advantage of using archive files.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]''Unless you really need to save disk space, it is encouraged to leave the compression disabled to keep good performances and take advantage of using archive files.''</blockquote>
 
 ===Discard backup data===
 
 This is a kind of emergency process to delete (move to recycle bin) all existing backup data of the current Target Location '''without restoring them'''. In other words the backed original files of the third-party software will be deleted (move to recycle bin) without being restored into the third-party software file tree.
 
-<blockquote>'''This action should never be done unless very specific cases.''' ''For instance, when the third-party software updated itself while some Packages still stood installed, turning backup data as outdated by the fact, and so not to be restored.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_warn.png|alt=warning]]'''This action should never be done unless very specific cases.''' ''For instance, when the third-party software updated itself while some Packages still stood installed, turning backup data as outdated by the fact, and so not to be restored.''</blockquote>
 
 
 ==Properties dialog ''Network Repositories'' tab==
 
 This properties tab gather parameters related to Network Repositories and download options.
 
-<blockquote>''The Network Repositories is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]''The Network Repositories is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
 
 [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2B_loc_prop_net.png|alt=Network Repositories List]]
 
