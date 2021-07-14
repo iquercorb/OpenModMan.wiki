@@ -4,11 +4,11 @@ The term '''Manager''' refers to the '''Open Mod Manager''' software itself and 
 
 The Manager is the base application and engine which allow to manage what is called Software Context and their related components.
 
-_The Software Context is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters._
+<blockquote>''The Software Context is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
 
 Since the Manager is due to apply and manage Mods (modifications) for a third-party softwares (or games), the primary objects it handle are the workspaces related to these third-party softwares, which here, are called Software Context or simply Context. So to say, like an image editor deals with images, Open Mod Manager deals with Software Context.
 
-<blockquote>The Manager can load and manage several Software Context within a single instance. Once loaded each Software Context is accessible via the Software Context selector</blockquote>
+<blockquote>''The Manager can load and manage several Software Context within a single instance. Once loaded each Software Context is accessible via the Software Context selector''</blockquote>
 
 
 =Manager Interface=
@@ -52,7 +52,7 @@ _The Software Contexts will be opened in the order the files are in the startup 
 
 The manager stores its global configuration and log files in a folder named Open Mod Manager located according the CSIDL_APPDATA Windows environement variable which, on modern systems is the following local to user application data folder:
 
-`C:\Users\<username>\AppData\Roaming\Open Mod Manager\`
+<pre>C:\Users\<username>\AppData\Roaming\Open Mod Manager\</pre>
 
 ==config.xml==
 
