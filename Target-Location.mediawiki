@@ -1,0 +1,25 @@
+The '''Target Location''' is the main sub-element of a Software Context and in some way, a key part of the Manager. Since the Manager is due to apply and manage Mods (modifications) for a third-party softwares (or games), the relation between the third-party software and Mods (modifications) to be installed is at center of its procedures. The Target Location is the entity that incarnate this relation, it is the route between the Manager and the third-party software.
+
+=Target Location Overview=
+
+A good way to understand Target Location is to view it as a port of the Manager that both serve as warehouse and make a route to the third-party software. The Target Location not only describes a route to the third-party software, it also hold - in tis default configuration - in its own folder the subfolders dedicated to store Packages (Mods) and backup data.
+
+The Target Location embed many parameters such as Network repositories or how to store backup data, but the most important, it defines three key parameters to interact wit the third-party software:
+
+* '''The Target Destination folder'''
+*: This is the folder where the Packages's (Mods) files are copied (installed) to modify the targeted third-party software. This is usually the third-party software root (or installation) folder.
+
+* '''The Library folder'''
+*: This is the folder where the Manager seeks for available Packages to be installed into the Target Destination folder.
+*: The Packages are (should be) created by developers in accordance to the third-party file tree and the Target Destination folder to be properly installed, this is why a Library folder is usually very specific to one particular Target Location and should never be shared between several ones.
+*: <blockquote>''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
+
+* '''The Backup folder'''
+*: This is the folder where the Manager will store backup of third-party software's overwritten files and the related restoration informations so to be able to properly uninstall Packages and restore the third-party software files to their original state.
+*: The Backup folder is a sensitive part, if this folder is deleted, or its content alterated, the Manager will no longer be able to restore the original third-party software files.
+*: <blockquote>''The way the Manager create and store backup data should allow this folder to be shared between several Target Location. However because a small risk of name collision remains, and because mixed backup data would be harder to identify in case of manual intervention, this is not encouraged.''</blockquote>
+
+=The Target Location home folder=
+
+Like its parent element (Software Context) the Target Location takes place in its home folder where are placed the Location definition file (.oml) itself and, in its default configuration, one Library subfolder to place aivailable Packages and a Backup subfolder to store backup data.
+
