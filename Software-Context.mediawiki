@@ -8,5 +8,105 @@ A simple way to understand ''Software Context'' is to view it as the root of a w
 
 A ''Software Context'' take place in its home folder where are placed the Context definition file (.omc) itself, related Target Location subfolders and eventual additional files. This home folder can be located anywhere and is usually automatically created via the Context Creation Wizard.
 
+[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_home.png|alt=Software Context Home]]
 
 Each ''Software Context'' should have its own home folder, not shared with another. It is technically possible to use the same home folder for multiple Software Context, however this has few interest and is not encouraged.
+
+<blockquote>''The Software Context home folder can be moved and renamed as wants. The definition file can also be renamed and not necessarily identical to its home folder.''</blockquote>
+
+==The Software Context definition (.omc) file==
+
+The parameters related to a Software Context is saved in a file with the OMC extension (.omc). This is the first file created within the home folder and it is the file you must open to load a Software Context.
+
+'''The location of the Software Context definition file determins the Software Context home folder.''' In other words, if you move the definition file to another folder, the new folder where you moved the definition file will becomes its home folder, and this whatever its content.
+
+<blockquote>''The OMC file is actualy a standard UTF-8 encoded XML file. It can be viewed and edited using any text editor supporting UTF-8 encoding.''</blockquote>
+
+==The Software Context's Target Locations==
+
+As Software Context itself is more a container, most relevant things are its components, the main one is the Target Location. The Target Location define a workspace related to a specific Target Destination folder (where Mods are to be installed) which is usualy the targeted third-party software root folder.
+
+<blockquote>''The Target Location is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
+
+A Software Context should have at least ONE Target Location, otherwise it is like an empty shell, with only a name and some basic defined parameters.
+
+==Target Locations modularity==
+
+Like the Software Context, in a modular mechanism purpose, the Target Location consist on an home folder with an inner definition file where the location of the definition file itself defines the Target Location home folder.
+
+In practical, When a Software Context loads, the Manager seeks for subfolders within the Software Context's home folder, in each subfolder search for a Target Location definition file (.oml) and if found, loads the Target Location like a Software Context's module. So, '''Target Locations and Software Contexts are not formally linked together''', this linking is dynamic, created at Software Context loading depending on found Target Locations within the Software Context's home folder.
+
+<blockquote>''What should be understood here is that it is actualy possible to move or copy a Target Location from one Software Context to another simply by moving or copying its home folder with its content from a Software Context home folder to another one.''</blockquote>
+
+=Creating a new Software Context=
+
+Open Mod Manager provides a Software Context creation Wizard which will guide you through the creation of a new Software Context and its first Target Location. This chapter will details each steps and parameters related to this procedure.
+
+==Launching Software Context Creation wizard==
+
+To launch the Software Context Creation Wizard, go to the '''File''' menu, select '''New''' then '''Software Context...'''
+
+==Wizard's Software Context parameters==
+
+===Software Context Name===
+
+This is the indicative name used to identify the Software Context among the others. By convention the home folder and definition file will be named according this value, however, it is a Software Context own value which is displayed as this name whathever how its home folder or definition file are named.
+
+===Path where to create Software Context home folder===
+
+This is the path to the folder where the wizard will create the Software Context home folder. This can be literally anywhere you want.
+
+<blockquote>''The Software Context home folder can be moved or renamed after the creation. Naming home folder and definition file the same as its name value is not mandatory, it is a simple convention.''</blockquote>
+
+===Resulting Software Context home===
+
+This is the resulting path composed from name and path parameters to show where the Wizard will actually create the Software Context home folder.
+
+==Wizard's Target Location parameters==
+
+<blockquote>''The Target Location is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
+
+===Target Location Name===
+
+This is the indicative name used to identify the Target Location among the others. By convention its home subfolder and definition file will be named according this value, however, it is a Target Location own value which is displayed as this name whathever how its home subfolder or definition file are named.
+
+===Target Destination folder===
+
+This is the third-party software reference target folder, where Packages are to be installed. This is the root of the the third-party software's file tree, and where the Packages's files will be copied to complete or overwrite third-party software's files. This is usually the targeted third-party software root (or installation) folder.
+
+<blockquote>''See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
+
+===Use custom Library folder===
+
+This parameter allow you to specify a custom folder as Packages Library. The Package Library folder is where the Manager will look at to find available Packages to be installed. By default, each Target Location have its own Library folder within its home folder, it is however possible to specify a custom folder, extern from home folder, and shared with others.
+
+===Use custom Backup folder===
+
+This parameter allow you to specify a custom folder as Backup storage. The Backup folder is where the Manager will store all backup data required to properly restore original third-party software files. By default, each Target Location have its own Backup folder within its home folder, it is however possible to specify a custom folder, extern from home folder, and shared with others.
+
+==Software Context Properties==
+
+To edit Software Context parameter, open and select the Software Context you want to edit parameters and click on the '''Edit''' menu then select '''Software Context properties...'''
+
+===Proterties dialog ''Settings'' tab===
+
+This properties tab gather the Software Context's base parameters.
+
+===Home folder===
+
+Displays the Software Context home folder path.
+
+===Indicative name===
+
+This is the indicative name or title, used to identify the Software Context among the others.
+
+<blockquote>''Changing this value '''does not''' rename the Software Context's definition file nor its home folder. You can freely rename these both element in the common way via Windows Explorer.''</blockquote>
+
+===Associated application icon===
+
+The Software Context associated application icon. A Software Context can be associated with an external icon, usualy from the third-party software it is related to.
+
+To select an icon to associate, click on the [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_stg_btn_open.png|alt=Software Context Home]] button then choose either an icon file or an application executable that display the desired icon.
+
+To remove the current associated icon, click on the [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_stg_btn_trash.png|alt=Software Context Home]] button.
+
