@@ -17,7 +17,7 @@ Since the Manager is due to apply and manage Mods (modifications) for a third-pa
 
 Because most features are related to Software Context, the Manager's base interface is very simple and count few elements:
 
-![Manager Interface](https://github.com/sedenion/OpenModMan/blob/master/help/images/1A_interface.png?raw=true)
+(https://github.com/sedenion/OpenModMan/blob/master/help/images/1A_interface.png?raw=true)
 
 # '''Software Context selector''' The Context selector holds the list of the currently opened Software Contexts and show the current active one. Several Software Contexts can be opened at the same time, you can switch from one to another easly and quickly by selecting it here.
 
