@@ -106,9 +106,9 @@ This is the indicative name or title, used to identify the Software Context amon
 
 The Software Context associated application icon. A Software Context can be associated with an external icon, usualy from the third-party software it is related to.
 
-To select an icon to associate, click on the [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_stg_btn_open.png|alt=Software Context Home]] button then choose either an icon file or an application executable that display the desired icon.
+To select an icon to associate, click on the [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_stg_btn_open.png|alt=Open]] button then choose either an icon file or an application executable that display the desired icon.
 
-To remove the current associated icon, click on the [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_stg_btn_trash.png|alt=Software Context Home]] button.
+To remove the current associated icon, click on the [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_stg_btn_trash.png|alt=Trash]] button.
 
 ==Properties dialog Target ''Locations'' tab==
 
@@ -116,7 +116,7 @@ This properties tab gather the Software Context's Target Locations list and rela
 
 <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]  ''The Target Location is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
 
-[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_loc.png|alt=Software Context Home]]
+[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_loc.png|alt=Target Locations List]]
 
 # '''Target Locations list''' 
 #: The list of the current Target Location linked to the Software Context. The list is ordered by internal indexation automatically incremented by order of creation. In case of multiple Target Locations this order can be modified as user preferences.
@@ -139,7 +139,7 @@ This properties tab gather the Software Context's Installation Batches list and 
 
 <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]  ''The Installation Batch is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
 
-[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_bat.png|alt=Software Context Home]]
+[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_bat.png|alt=Installation Batches List]]
 
 # '''Installation Batches list''' 
 #: The list of the current Installation Batches linked to the Software Context. The list is ordered by internal indexation automatically incremented by order of creation. In case of multiple Installation Batches this order can be modified as user preferences.
