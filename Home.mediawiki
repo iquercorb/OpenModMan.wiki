@@ -17,3 +17,21 @@ Since most of mods are provided by users or communities, and downloaded by other
 ==Generic and versatile==
 
 Open Mod Mod manager is not focused to work with a specific game or software, it is in contrary designed to be generic, very flexible, and to adapt to the most configurations as possible and even for what was not though in the start. The configuration architecture is modular, stored as human readable XML files. Editing merging or deleting configuration modules can be as simple as - litteraly - moving subfolders from one location to another.
+
+=Help sections=
+
+==[[The Manager|The Manager]]==
+
+The Manager itself and its base functions
+
+==[[Software Context|Software Context]]==
+
+The Manager related primary object, its characteristics and parameters.
+
+==[[Target Location|Target Location]]==
+
+The main sub-element of a Software Context and in some way, a key part of the Manager.
+
+==[[Mod Packages|Mod Packages]]==
+
+The objects that apply the modifications to the third-party software. 
