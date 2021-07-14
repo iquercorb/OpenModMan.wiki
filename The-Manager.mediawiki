@@ -19,12 +19,14 @@ Because most features are related to Software Context, the Manager's base interf
 
 [[https://github.com/sedenion/OpenModMan/blob/master/help/images/1A_interface.png|alt=Manager Interface]]
 
-# '''Software Context selector''' The Context selector holds the list of the currently opened Software Contexts and show the current active one. Several Software Contexts can be opened at the same time, you can switch from one to another easly and quickly by selecting it here.
+# '''Software Context selector''' 
+#: The Context selector holds the list of the currently opened Software Contexts and show the current active one. Several Software Contexts can be opened at the same time, you can switch from one to another easly and quickly by selecting it here.
 
-# '''Software Context associated icon''' This is the icon associated with the current active Software Context. Each Software Context can have a specific custom icon associated, usually related to the application it represents.
+# '''Software Context associated icon''' 
+#: This is the icon associated with the current active Software Context. Each Software Context can have a specific custom icon associated, usually related to the application it represents.
 
-# '''Manager modules tabs''' The manager features are grouped into several big modules related to a specific theme. this tab lists and provides quick access to each of them.
-
+# '''Manager modules tabs''' 
+#: The manager features are grouped into several big modules related to a specific theme. this tab lists and provides quick access to each of them.
 
 =Manager Options=
 
