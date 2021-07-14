@@ -110,3 +110,26 @@ To select an icon to associate, click on the [[https://github.com/sedenion/OpenM
 
 To remove the current associated icon, click on the [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_stg_btn_trash.png|alt=Software Context Home]] button.
 
+==Properties dialog Target ''Locations'' tab==
+
+This properties tab gather the Software Context's Target Locations list and related actions.
+
+<blockquote>''The Target Location is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
+
+[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_loc.png|alt=Software Context Home]]
+
+# '''Target Locations list'''
+The list of the current Target Location linked to the Software Context. The list is ordered by internal indexation automatically incremented by order of creation. In case of multiple Target Locations this order can be modified as user preferences.
+
+# '''Delete Target Location button'''
+Deletes the selected Target Location in list. This operation permanently deletes the Target Location home folder and all its content except if the Library folder is not empty (in this case, the Library folder is left alone and untouched within the home folder).
+<blockquote>''The deletion process also uninstall all packages in order to delete all backup data and restore the third-party software initial state.''</blockquote>
+
+# '''Modify Target Location button'''
+Opens the Target Location properties dialog window for the selected Target Location in list.
+
+# '''New Target Location button'''
+Opens the Target Location Creation dialog window to add an new Target Location within the Software Context home folder.
+
+# '''Up and Down buttons'''
+In case of multiple Target Locations, allow to change the position in list of the selected Target Location.
