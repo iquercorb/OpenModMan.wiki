@@ -10,4 +10,6 @@ Since each (third-party) software have its own file tree and architecture, the M
 
 A good and simple solution allowing to easily adapt genericaly any Mods to any third-party sofrware were found some year ago by other mod managing software. This solution consists on, for the mod creator, to strictly replicate the targeted third-party software's folders tree, in order to allow the mod managing software to perform an automatic comparison, then overwriting or adding each file (or folder) where it is supposed to be within the third-party file tree.
 
+[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2C_pkg_arch.png|alt=Package Tree matches Third-party software]]
+
 Since a same third-party software have the same file tree every where it is installed, the only thing the mod creator had to do, is to tell people to find the third-party software's installation folder (root of the file tree), then applying mods from there. And this is exactly the way Open Mod Manager works, through its object of Target Location.
