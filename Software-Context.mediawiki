@@ -118,18 +118,34 @@ This properties tab gather the Software Context's Target Locations list and rela
 
 [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_loc.png|alt=Software Context Home]]
 
-# '''Target Locations list'''
-The list of the current Target Location linked to the Software Context. The list is ordered by internal indexation automatically incremented by order of creation. In case of multiple Target Locations this order can be modified as user preferences.
+# '''Target Locations list''' The list of the current Target Location linked to the Software Context. The list is ordered by internal indexation automatically incremented by order of creation. In case of multiple Target Locations this order can be modified as user preferences.
 
-# '''Delete Target Location button'''
-Deletes the selected Target Location in list. This operation permanently deletes the Target Location home folder and all its content except if the Library folder is not empty (in this case, the Library folder is left alone and untouched within the home folder).
-<blockquote>''The deletion process also uninstall all packages in order to delete all backup data and restore the third-party software initial state.''</blockquote>
+# '''Delete Target Location button''' Deletes the selected Target Location in list. This operation permanently deletes the Target Location home folder and all its content except if the Library folder is not empty (in this case, the Library folder is left alone and untouched within the home folder). <blockquote>''The deletion process also uninstall all packages in order to delete all backup data and restore the third-party software initial state.''</blockquote>
 
-# '''Modify Target Location button'''
-Opens the Target Location properties dialog window for the selected Target Location in list.
+# '''Modify Target Location button''' Opens the Target Location properties dialog window for the selected Target Location in list.
 
-# '''New Target Location button'''
-Opens the Target Location Creation dialog window to add an new Target Location within the Software Context home folder.
+# '''New Target Location button''' Opens the Target Location Creation dialog window to add an new Target Location within the Software Context home folder.
 
-# '''Up and Down buttons'''
-In case of multiple Target Locations, allow to change the position in list of the selected Target Location.
+# '''Up and Down buttons''' In case of multiple Target Locations, allow to change the position in list of the selected Target Location.
+
+Properties dialog ''Installation Batches'' tab
+
+This properties tab gather the Software Context's Installation Batches list and related actions.
+
+<blockquote>''The Installation Batch is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
+
+[[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_prop_bat.png|alt=Software Context Home]]
+
+# '''Installation Batches list''' The list of the current Installation Batches linked to the Software Context. The list is ordered by internal indexation automatically incremented by order of creation. In case of multiple Installation Batches this order can be modified as user preferences.
+
+# '''Delete Installation Batch button''' Deletes (permanently) the selected Installation Batch in list.
+
+# '''Modify Installation Batch button''' Opens the Installation Batch properties dialog window for the selected Installation Batch in list.
+
+# '''New Installation Batch button''' Opens the Installation Batch Creation dialog window to create a new Installation Batch for the Software Context.
+
+# '''Up and Down buttons''' In case of multiple Installation Batch, allow to change the position in list of the selected Installation Batch.
+
+===Batches execution in Quiet Mode===
+
+If enabled, the Quiet Mode for Installation Batches execution disables all the usual packages installation and uninstallation related warnings messages. This allow fluent batch executions to its conclusion witout interruption nor required action.
