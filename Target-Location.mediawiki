@@ -12,12 +12,12 @@ The Target Location embed many parameters such as Network repositories or how to
 * '''The Library folder'''
 *: This is the folder where the Manager seeks for available Packages to be installed into the Target Destination folder.
 *: The Packages are (should be) created by developers in accordance to the third-party file tree and the Target Destination folder to be properly installed, this is why a Library folder is usually very specific to one particular Target Location and should never be shared between several ones.
-*: <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]''  See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
+*: <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i|bottom]]''  See the Mod Package chapter for more informations about the Target Destination folder, the Packages's architecture and how they are installed.''</blockquote>
 
 * '''The Backup folder'''
 *: This is the folder where the Manager will store backup of third-party software's overwritten files and the related restoration informations so to be able to properly uninstall Packages and restore the third-party software files to their original state.
 *: The Backup folder is a sensitive part, if this folder is deleted, or its content alterated, the Manager will no longer be able to restore the original third-party software files.
-*: <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]  ''The way the Manager create and store backup data should allow this folder to be shared between several Target Location. However because a small risk of name collision remains, and because mixed backup data would be harder to identify in case of manual intervention, this is not encouraged.''</blockquote>
+*: <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note|middle]]  ''The way the Manager create and store backup data should allow this folder to be shared between several Target Location. However because a small risk of name collision remains, and because mixed backup data would be harder to identify in case of manual intervention, this is not encouraged.''</blockquote>
 
 =The Target Location home folder=
 
