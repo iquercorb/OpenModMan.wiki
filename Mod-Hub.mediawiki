@@ -1,30 +1,30 @@
-The '''Software Context''' is the Manager related primary object. Since the Manager is due to apply and manage Mods (modifications) for a third-party softwares (or games), the primary objects it handle are the workspaces related to these third-party softwares, which here, are called Software Context or simply Context. So to say, like an image editor deals with images, Open Mod Manager deals with Software Context.
+The '''Mod Hub''' is the Manager related primary object. Since the Manager is due to apply and manage Mods (modifications) for a third-party softwares (or games), the primary objects it handle are the workspaces related to these third-party softwares, which here, are called Software Context or simply Context. So to say, like an image editor deals with images, Open Mod Manager deals with Software Context.
 
-=Software Context Overview=
+=Mod Hub Overview=
 
-A simple way to understand ''Software Context'' is to view it as the root of a workspace related to a third-party software. This workspace is both abstract and concrete by the way a Software Context is located in its own standalone folder which will contains sub-elements related to this Context.
+A simple way to understand ''Mod Hub'' is to view it as the root of a workspace related to a third-party software. This workspace is both abstract and concrete by the way a Software Context is located in its own standalone folder which will contains sub-elements related to this Context.
 
-==The Software Context home folder==
+==The Mod Hub home folder==
 
-A ''Software Context'' take place in its home folder where are placed the Context definition file (.omc) itself, related Target Location subfolders and eventual additional files. This home folder can be located anywhere and is usually automatically created via the Context Creation Wizard.
+A ''Mod Hub'' take place in its home folder where are placed the Context definition file (.omc) itself, related Target Location subfolders and eventual additional files. This home folder can be located anywhere and is usually automatically created via the Context Creation Wizard.
 
 [[https://github.com/sedenion/OpenModMan/blob/master/help/images/2A_ctx_home.png|alt=Software Context Home]]
 
-Each ''Software Context'' should have its own home folder, not shared with another. It is technically possible to use the same home folder for multiple Software Context, however this has few interest and is not encouraged.
+Each ''Mod Hub'' should have its own home folder, not shared with another. It is technically possible to use the same home folder for multiple Software Context, however this has few interest and is not encouraged.
 
 <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]  ''The Software Context home folder can be moved and renamed as wants. The definition file can also be renamed and not necessarily identical to its home folder.''</blockquote>
 
-==The Software Context definition (.omc) file==
+==The Mod Hub definition (.omx) file==
 
-The parameters related to a Software Context is saved in a file with the OMC extension (.omc). This is the first file created within the home folder and it is the file you must open to load a Software Context.
+The parameters related to a Software Context is saved in a file with the OMX extension (.omx). This is the first file created within the home folder and it is the file you must open to load a Software Context.
 
 '''The location of the Software Context definition file determins the Software Context home folder.''' In other words, if you move the definition file to another folder, the new folder where you moved the definition file will becomes its home folder, and this whatever its content.
 
-<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]  ''The OMC file is actualy a standard UTF-8 encoded XML file. It can be viewed and edited using any text editor supporting UTF-8 encoding.''</blockquote>
+<blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_note.png|alt=note]]  ''The OMX file is actualy a standard UTF-8 encoded XML file. It can be viewed and edited using any text editor supporting UTF-8 encoding.''</blockquote>
 
-==The Software Context's Target Locations==
+==The Mod Hub's Target Locations==
 
-As Software Context itself is more a container, most relevant things are its components, the main one is the Target Location. The Target Location define a workspace related to a specific Target Destination folder (where Mods are to be installed) which is usualy the targeted third-party software root folder.
+As ''Mod Hub'' itself is more a container, most relevant things are its components, the main one is the Target Location. The Target Location define a workspace related to a specific Target Destination folder (where Mods are to be installed) which is usualy the targeted third-party software root folder.
 
 <blockquote>[[https://github.com/sedenion/OpenModMan/blob/master/help/images/icon_info.png|alt=i]]  ''The Target Location is not the purpose of this chapter, it has its own chapter which explain its principle, review its components and related parameters.''</blockquote>
 
