@@ -50,7 +50,7 @@ This is the list of referenced Mods by this Repository Definition. Here you can 
 
 ### Referenced Mod details
 
-The left frame of the **Repository Editor** give you access to the currently selected referenced Mod informations and parameters.
+The right frame of the **Repository Editor** give you access to the currently selected referenced Mod informations and parameters.
 
 #### Custom download link:
 This is either the relative path or full URL that will override the **Default files download link** parameter in order to build its full download URL. This parameter allow to configure individual link for each Mod if necessary. There are two options:
