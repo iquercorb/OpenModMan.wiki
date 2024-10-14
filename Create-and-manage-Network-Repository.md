@@ -94,3 +94,20 @@ Here you understand that Open Mod Manager simply concatenate Base Address to Nam
 
 #### Raw URL coordinate
 This method is usually for unfortunate people who are forced to use the weird URL as supplied by their Cloud storage provider, it simply consist of putting the raw URL to your Definition file. Your also can use it if you are rustic and have no time to spent with snobbish decomposed parameters such as *Base Address* and *Name*.
+
+### Conclusion
+
+At this stage if Open Mod Manager validate your Repository this mean you have well done the first big half of the job. The second half of the job will be, if not already done, to upload all your Mod files to make them available for download in the suitable way you specified in the Definition.
+
+It is now up to you to verify everything is fine by refreshing the Repository List in your Channel Network Library and test some downloads.
+
+
+## Cloud Storage issues
+
+If you are using a Cloud Storage, a problem frequently encountered is that files made available are not directly downloadable or are supplied via specific redirection protocols that Open Mod Manager doesn't handle. **In all cases the replied data that Open Mod Manager receive is not the expected one**. If it expect a Repository Definition, it will try to parse it and fail. In the case of Mod, it will checksum received data and tell your checksum mismatches.
+
+#### The obvious case
+The first thing to do is to test your URL in a web browser, if your browser show a web page instead of download file, you can understand that this will never work in Open Mod Manager, its it will receive this web page instead of the file data.
+
+#### The sneaky case
+It may happen that the file properly download using a web browser while Open Mod Manager is telling you that it received bad data. This may happen if the Cloud Storage use a special protocol or intermediary page with advanced code that redirect to the data to be downloaded. The web browser is smart enough to handle that, but not Open Mod Manager. In this case, you must search in your Cloud Storage provider for a way to provide a direct download link for your files.
