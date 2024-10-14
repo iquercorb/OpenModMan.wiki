@@ -4,7 +4,7 @@ A **Network Repository** is essentially an online server that provides a list of
 
 Technically speaking, a **Network Repository** is XML data (called Definition) that Open Mod Manager will download then parse. Open Mod Manager download these data through the HTTP protocol, the same used from common web navigation. That's why configuring a **Network Repository** in client side require to provide an URL, either full raw address or with prefix and suffix coordinates.
 
-In summary, Open Mod Manager more or less act as a (very rudimentary) internet browser that request an URL and get data from a distant http server (ie. Web server), except that here, data is not usual the HTML, but XML.
+In summary, Open Mod Manager more or less act as a (very rudimentary) internet browser that request an URL and get data from a distant http server (ie. Web server), except that here, data is not the usual HTML, but XML.
 
 ## Prerequisites
 
