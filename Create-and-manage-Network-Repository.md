@@ -53,7 +53,7 @@ This is the list of referenced Mods by this Repository Definition. Here you can 
 The left frame of the **Repository Editor** give you access to the currently selected referenced Mod informations and parameters.
 
 #### Custom download link:
-This is either the relative path or full URL that will be prepend to Mod filename in order to build its full download URL. This parameter override the **Default files download link** parameter to allow to configure individual link for each Mod if necessary. There are two options:
+This is either the relative path or full URL that will override the **Default files download link** parameter in order to build its full download URL. This parameter allow to configure individual link for each Mod if necessary. There are two options:
 
 - **Relative path** : In this case, the path is appended to Repository Base Address to build the final URL, for example assuming your repository base address is `http://www.example.org/mods` the **Custom download link** is set to `/files` the final download URL for `My_Mod.zip` will be `http://www.example.org/mods/files/My_Mod.zip`
 
