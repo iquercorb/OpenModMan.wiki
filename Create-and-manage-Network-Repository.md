@@ -74,8 +74,6 @@ There is the list of Mod dependencies. It is automatically extracted from the Mo
 
 *Note: Modifying Mod dependencies in Repository Definition does not modify the dependencies saved in the Mod file itself.*
 
-Indeed, Cloud Storage providers often supply file download via their own web interfaces (and here, the problem is obvious) or, more problematic, via, an apparent direct download (that work in your web browser) but that is in fact a web page that redirect programmatically to the file.
-
 ### Saving Repository Definition
 
 Once you are done with your Repository configuration and referenced Mods, you can save you work via the menu **File > Save As...**. The saved file contain XML data that is actually the Repository XML Definition data.
