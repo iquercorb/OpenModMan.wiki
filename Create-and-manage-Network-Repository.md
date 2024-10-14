@@ -31,15 +31,47 @@ So, once you are done with prerequisites, the first step is to create a Reposito
 
 Once in the Repository Editor, go to the menu **File > New > Repository definition...** in order to be able to edit your new Repository Definition.
 
+### Main Repository informations
+
+The left frame of the **Repository Editor** is where you configure and edit the Repository main parameters and the list of provided Mods.
+
 #### Description
 This is a short optional name or description of the Repository that will appear in the Channel's Repositories List (after a first succeed poll)
 
 #### Default files download link
-This is either the relative path or full URL that will be prepend to all Mods filenames in order to build a full download URL. There are several options:
+This is either the relative path or URL Prefix that will be used to build the final download URL for each referenced Mod (except for thoses who have a Custom download link configured, see below). There are two options:
 
 - **Relative path** : In this case, the path is appended to Repository Base Address to build the final URL, for example assuming your repository base address is `http://www.example.org/mods` the **Default files download link** is set to `/files` the final download URL for `My_Mod.zip` will be `http://www.example.org/mods/files/My_Mod.zip`
 
-- **Full URL** : In this case, the URL is simply prepend to the Mod filename to build the final URL, for example assuming the **Default files download link** is set to `http://www.example.org/dowloads.php?file=` the final download URL for `My_Mod.zip` will be `http://www.example.org/dowloads.php?file=My_Mod.zip`
+- **URL Prefix** : In this case, the URL prefix is simply prepend to the Mod filename to build the final URL, for example assuming the **Default files download link** is set to `http://www.example.org/dowloads.php?file=` the final download URL for `My_Mod.zip` will be `http://www.example.org/dowloads.php?file=My_Mod.zip`
 
+#### Referenced Mods:
+This is the list of referenced Mods by this Repository Definition. Here you can either add Mods either one by one by selecting a single file, or by batch by selecting a folder. The Repository Editor will check and parse each files to only add the valid Mods. By selecting a Mod in this list you also can check and edit details about this specific Mod.
+
+### Referenced Mod details
+
+The left frame of the **Repository Editor** give you access to the currently selected referenced Mod informations and parameters.
+
+#### Custom download link:
+This is either the relative path or full URL that will be prepend to Mod filename in order to build its full download URL. This parameter override the **Default files download link** parameter to allow to configure individual link for each Mod if necessary. There are two options:
+
+- **Relative path** : In this case, the path is appended to Repository Base Address to build the final URL, for example assuming your repository base address is `http://www.example.org/mods` the **Custom download link** is set to `/files` the final download URL for `My_Mod.zip` will be `http://www.example.org/mods/files/My_Mod.zip`
+
+- **Full URL** : In this case, the value specified as **Custom download link** is directly used as download link to download the file.
+
+#### Thumbnail image:
+This is the thumbnail image associated with the Mod. It is automatically extracted from the Mod if exist, otherwise you can and one. 
+
+*Note: Modifying Mod thumbnail in Repository Definition does not modify the thumbnail saved in the Mod file itself.*
+
+#### Description text:
+This is the description text associated with the Mod. It is automatically extracted from the Mod if exist, otherwise you can edit it. 
+
+*Note: Modifying Mod description in Repository Definition does not modify the description saved in the Mod file itself.*
+
+#### Dependencies:
+There is the list of Mod dependencies. It is automatically extracted from the Mod if exist, otherwise you can edit it.
+
+*Note: Modifying Mod dependencies in Repository Definition does not modify the dependencies saved in the Mod file itself.*
 
 Indeed, Cloud Storage providers often supply file download via their own web interfaces (and here, the problem is obvious) or, more problematic, via, an apparent direct download (that work in your web browser) but that is in fact a web page that redirect programmatically to the file.
