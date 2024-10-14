@@ -6,7 +6,7 @@ Technically speaking, a **Network Repository** is XML data (called Definition) t
 
 In summary, Open Mod Manager more or less act as a (very rudimentary) internet browser that request an URL and get data from a distant http server (ie. Web server), except that here, data is not usual the HTML, but XML.
 
-## Prerequisite
+## Prerequisites
 
 In order to host/provide a **Network Repository** you need a place where to host Repository XML Definition so Open Mod Manager users can download this XML Definition at a suitable http(s) URL.
 
@@ -23,8 +23,23 @@ If you own a Web hosting with Content Management System such as WordPress, you a
 #### Cloud Storage (and here comes problems)
 The Cloud storage is the less recommended solution despite it is often the most popular. If you choose this option you must ensure that your Cloud Storage provider allow file direct download, and that you provides the proper URL for that purpose to users (See **Cloud Storage Issues** for more details). In that case, you will be able to host Repository XML Definition as file to download.
 
-## Creating or Updating Repository Definition
+## Creating Repository Definition
 
-Once you are done with Prerequisite, the first step is to create a Repository XML Definition. This is done via the Repository Editor, that you open via the menu **Tools > Repository Editor**
+The Repository Definition is a file with XML data that provides a list of Mods with their relevant informations (description, pictures) and required parameters to download them (address, file size, checksum, etc.).
+
+So, once you are done with prerequisites, the first step is to create a Repository XML Definition and it is done via the **Repository Editor**. The **Repository Editor** is integrated to Open Mod Manager, you access it via the menu **Tools > Repository Editor...**.
+
+Once in the Repository Editor, go to the menu **File > New > Repository definition...** in order to be able to edit your new Repository Definition.
+
+#### Description
+This is a short optional name or description of the Repository that will appear in the Channel's Repositories List (after a first succeed poll)
+
+#### Default files download link
+This is either the relative path or full URL that will be prepend to all Mods filenames in order to build a full download URL. There are several options:
+
+- **Relative path** : In this case, the path is appended to Repository Base Address to build the final URL, for example assuming your repository base address is `http://www.example.org/mods` the **Default files download link** is set to `/files` the final download URL for `My_Mod.zip` will be `http://www.example.org/mods/files/My_Mod.zip`
+
+- **Full URL** : In this case, the URL is simply prepend to the Mod filename to build the final URL, for example assuming the **Default files download link** is set to `http://www.example.org/dowloads.php?file=` the final download URL for `My_Mod.zip` will be `http://www.example.org/dowloads.php?file=My_Mod.zip`
+
 
 Indeed, Cloud Storage providers often supply file download via their own web interfaces (and here, the problem is obvious) or, more problematic, via, an apparent direct download (that work in your web browser) but that is in fact a web page that redirect programmatically to the file.
