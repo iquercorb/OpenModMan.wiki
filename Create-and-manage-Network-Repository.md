@@ -75,3 +75,22 @@ There is the list of Mod dependencies. It is automatically extracted from the Mo
 *Note: Modifying Mod dependencies in Repository Definition does not modify the dependencies saved in the Mod file itself.*
 
 Indeed, Cloud Storage providers often supply file download via their own web interfaces (and here, the problem is obvious) or, more problematic, via, an apparent direct download (that work in your web browser) but that is in fact a web page that redirect programmatically to the file.
+
+### Saving Repository Definition
+
+Once you are done with your Repository configuration and referenced Mods, you can save you work via the menu **File > Save As...**. The saved file contain XML data that is actually the Repository XML Definition data.
+
+## Publishing your Repository
+
+Once you have your Repository XML Definition file, you have to make it available over internet. Depending the option you choose, you'll have to upload it via FTP in the proper location in your web server; make it available as a downloadable file in your CMS or your Cloud Storage. 
+
+### Test your repository
+The next step is to test your repository by configuring it into Open Mod Manager. Depending web hosting option you chooses, you may configure the Repository using **Named Repository coordinates** or **Raw URL coordinates** if required. 
+
+#### Named Repository coordinates
+If your Repository Definition file is available via a classical and well formed URL, you can opt for the **Named Repository coordinates**. For example, assuming the URL to download the Definition file is `http://example.org/mods/default.xml` the Repository base address will be `http://example.org/mods` and the Repository Name will be `default` which is the Definition file name without its extension. 
+
+Here you understand that Open Mod Manager simply concatenate Base Address to Name then ad the proper file extension (it actually test both .xml and .omx extensions), so a Base Address like `http://example.org/mods/repo.php?ref=` can also work.
+
+#### Raw URL coordinate
+This method is usually for unfortunate people who are forced to use the weird URL as supplied by their Cloud storage provider, it simply consist of putting the raw URL to your Definition file. Your also can use it if you are rustic and have no time to spent with snobbish decomposed parameters such as *Base Address* and *Name*.
