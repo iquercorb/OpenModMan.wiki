@@ -108,4 +108,4 @@ If you are using a Cloud Storage, a problem frequently encountered is that files
 
 - **The sneaky case**: It may happen that the file properly download using a web browser while Open Mod Manager is failing. The usual cause is the Cloud Storage that use a special protocol or some sort of intermediary page with javascript that redirect to the data to be downloaded. The web browser is smart enough to handle that, but not Open Mod Manager. 
 
-In the both cases, you must search in your Cloud Storage provider for a way to provide a direct download link for your files. If your computer kung-fu is strong enough, you can use a command-line application like **Wget for Windows**, this may help you to see what actually happen under the hood.
+In the both cases, you must search in your Cloud Storage provider for a way to provide a direct download link for your files. If your computer kung-fu is strong enough, you can use a command-line application like [Wget for Windows](https://gnuwin32.sourceforge.net/packages/wget.htm) to be used via Powershell `wget http://www.example.org/my_file.xml`, this may help you to see what actually happen under the hood. 
