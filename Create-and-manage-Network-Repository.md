@@ -105,7 +105,7 @@ It is now up to you to verify everything is fine by refreshing the Repository Li
 If you are using a Cloud Storage, a problem frequently encountered is that files made available are not directly downloadable or are supplied via specific redirection protocols that Open Mod Manager doesn't handle. **In all cases the replied data that Open Mod Manager receive is not the expected one**. If it expect a Repository Definition, it will try to parse it and fail. In the case of Mod, it will checksum received data and tell you that checksum mismatches.
 
 #### The obvious case
-The first thing to do is to test your URL in a web browser, if your browser show a web page instead of download file, you can understand that this will never work in Open Mod Manager, its it will receive this web page instead of the file data.
+The first thing to do is to test your URL in a web browser, if your browser show a web page instead of raw XML data or downloading a file, you can understand that this will never work in Open Mod Manager, its it will receive this web page instead of the file data.
 
 #### The sneaky case
 It may happen that the file properly download using a web browser while Open Mod Manager is telling you that it received bad data. This may happen if the Cloud Storage use a special protocol or intermediary page with advanced code that redirect to the data to be downloaded. The web browser is smart enough to handle that, but not Open Mod Manager. In this case, you must search in your Cloud Storage provider for a way to provide a direct download link for your files.
